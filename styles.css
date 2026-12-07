@@ -210,9 +210,24 @@ h3,
 }
 
 @media (max-width: 720px) {
+  .hero-actions {
+    justify-content: center;
+  }
+
   .hero-actions .btn-primary,
   .hero-actions #btn-hero-whatsapp {
     display: none;
+  }
+
+  .hero-actions a[href="#productos"] {
+    background: var(--berry);
+    color: var(--foam);
+    border-color: transparent;
+    box-shadow: 0 10px 24px rgba(165, 40, 40, 0.28);
+  }
+
+  .hero-actions a[href="#productos"]:hover {
+    background: var(--berry-deep);
   }
 }
 
