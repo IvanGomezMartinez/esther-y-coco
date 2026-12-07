@@ -140,11 +140,11 @@ h3,
 .hero-copy {
   position: relative;
   z-index: 1;
-  width: min(42rem, 100%);
+  width: min(52rem, calc(100% - (var(--gutter) * 2)));
   margin: 0 0 0;
   margin-left: var(--gutter);
   margin-bottom: clamp(2rem, 6vw, 3.5rem);
-  padding: 1.35rem 1.4rem 1.5rem;
+  padding: 1.35rem 1.6rem 1.5rem;
   border-radius: 1.15rem;
   background: rgba(28, 20, 16, 0.72);
   box-shadow: 0 18px 40px rgba(28, 20, 16, 0.28);
@@ -186,9 +186,20 @@ h3,
 
 .hero-lead {
   margin: 1rem 0 0;
-  max-width: 34ch;
-  font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+  max-width: none;
+  font-size: clamp(1rem, 2.1vw, 1.25rem);
   color: rgba(255, 250, 244, 0.9);
+}
+
+.hero-lead-line {
+  display: block;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .hero-lead-line {
+    white-space: normal;
+  }
 }
 
 .hero-actions {
