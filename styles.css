@@ -209,6 +209,13 @@ h3,
   margin-top: 1.6rem;
 }
 
+@media (max-width: 720px) {
+  .hero-actions .btn-primary,
+  .hero-actions #btn-hero-whatsapp {
+    display: none;
+  }
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
