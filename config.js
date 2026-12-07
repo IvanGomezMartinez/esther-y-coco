@@ -5,7 +5,6 @@
 window.SITE = {
   brand: "Esther & Coco",
   brandLine: "Repostería de Casa",
-  maker: "Hecho en casa, en Madrid · Esther y Coco",
   email: "estherms1970@gmail.com",
   whatsapp: "34680849709",
   mailSubject: "Encargo — Esther & Coco",

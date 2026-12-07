@@ -17,9 +17,6 @@
   var titleEl = document.querySelector("[data-brand-title]");
   if (titleEl) titleEl.textContent = brand;
 
-  var makerEl = document.querySelector("[data-maker]");
-  if (makerEl && site.maker) makerEl.textContent = site.maker;
-
   document.title = brand + " — " + brandLine + " en Madrid";
 
   function mailHref() {
