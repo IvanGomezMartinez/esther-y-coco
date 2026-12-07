@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es" data-type="place">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="page-type" content="place" />
+    <meta name="site-kind" content="other" />
+    <meta name="page-kind" content="place" />
+    <title>Esther &amp; Coco — Repostería de Casa en Madrid</title>
+    <meta
+      name="description"
+      content="Esther & Coco: tartas y roscones caseros en Madrid. Nata fresca, fruta natural y masas elaboradas desde cero. Pedidos bajo encargo."
+    />
+    <meta property="og:title" content="Esther & Coco — Repostería de Casa" />
+    <meta
+      property="og:description"
+      content="Tartas y roscones caseros bajo encargo. Productos naturales, hechos en casa por Esther."
+    />
+    <meta property="og:image" content="./images/portada-esther-coco.jpg" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560;9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" data-brand>Esther &amp; Coco</a>
+      <a class="nav-cta" href="#contacto">Contactar</a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="./images/portada-esther-coco.jpg"
+            alt=""
+            width="1536"
+            height="1024"
+            fetchpriority="high"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+        <div class="hero-copy">
+          <p class="hero-kicker" data-maker>Hecho en casa, en Madrid · Esther y Coco</p>
+          <h1>
+            <span data-brand-title>Esther &amp; Coco</span>
+            <span class="hero-sub" data-brand-line>Repostería de Casa</span>
+          </h1>
+          <p class="hero-lead">
+            Tartas y roscones artesanales bajo encargo: masa casera, nata 100&nbsp;%
+            láctea y fruta natural. Sin preparados industriales.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="btn-hero-email" href="#contacto">Encargar por correo</a>
+            <a class="btn btn-ghost" id="btn-hero-whatsapp" href="#contacto">WhatsApp</a>
+            <a class="btn btn-ghost" href="#productos">Ver productos</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="productos">
+        <div class="section-head">
+          <h2>Lo que se puede encargar</h2>
+          <p>
+            Formatos ya elaborados y probados. Precios orientativos; cada encargo
+            se confirma según fecha y disponibilidad.
+          </p>
+        </div>
+
+        <div class="products">
+          <article class="product">
+            <div class="product-media">
+              <img
+                src="./images/tarta-fresas.jpg"
+                alt="Tarta de chocolate, Kit Kat, nata y fresas naturales para unas 30 raciones"
+                width="1200"
+                height="960"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-body">
+              <h3>Tarta de fresas, nata y Kit&nbsp;Kat</h3>
+              <span class="price">150&nbsp;€</span>
+              <p>
+                Bizcochos caseros, 1,5&nbsp;kg de nata fresca montada al momento,
+                1,7&nbsp;kg de fresas naturales y cobertura de chocolate. Formato
+                grande de celebración.
+              </p>
+              <ul class="specs">
+                <li>~30 raciones · molde de ~30&nbsp;cm · ~5&nbsp;kg</li>
+                <li>También disponible en 8 y 16 raciones (precio a confirmar)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product product--flip">
+            <div class="product-media">
+              <img
+                src="./images/roscon.jpg"
+                alt="Roscón de Reyes artesanal con almendra y fruta escarchada, sin nata"
+                width="1200"
+                height="960"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-body">
+              <h3>Roscón de Reyes</h3>
+              <span class="price">desde 30&nbsp;€</span>
+              <p>
+                Masa artesanal elaborada desde cero, con almendra y fruta
+                escarchada. Ideal para Reyes y celebraciones de enero.
+              </p>
+              <ul class="specs">
+                <li>Mediano sin nata · ~800&nbsp;g totales orientativos · 30&nbsp;€</li>
+                <li>Con nata 100&nbsp;% láctea · formato grande · 60&nbsp;€</li>
+              </ul>
+              <p class="note">
+                Pronto añadiremos foto del roscón relleno de nata.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="band" id="como">
+        <div class="section">
+          <h2>Pedidos con calma, hechos a mano</h2>
+          <p>
+            No hay stock ni envío express: cada pieza se prepara cuando hay hueco,
+            con ingredientes frescos del día.
+          </p>
+          <div class="steps">
+            <div class="step">
+              <strong>1. Escribes</strong>
+              <p>Indica producto, tamaño y fecha. Respondemos con disponibilidad.</p>
+            </div>
+            <div class="step">
+              <strong>2. Confirmamos</strong>
+              <p>Cerramos detalle, precio y punto de recogida o entrega en Madrid.</p>
+            </div>
+            <div class="step">
+              <strong>3. Se elabora</strong>
+              <p>Se monta cerca de la fecha para que nata y fruta lleguen en su punto.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contacto">
+        <div class="section-head">
+          <h2>Contactar para encargar</h2>
+          <p>
+            Cuéntanos qué necesitas y la fecha. Gestionamos huecos a mano; si no
+            hay disponibilidad, te lo decimos con claridad.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" id="btn-email" href="#">Escribir un correo</a>
+          <a class="btn btn-outline is-hidden" id="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+        <p class="contact-meta" id="contact-hint">
+          Correo o WhatsApp: Esther te confirma hueco y detalles.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <span
+          ><span data-brand>Esther &amp; Coco</span> ·
+          <span data-brand-line>Repostería de Casa</span></span
+        >
+        <span>Bajo encargo · Madrid</span>
+      </div>
+    </footer>
+
+    <script src="./config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
