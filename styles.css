@@ -209,24 +209,23 @@ h3,
   margin-top: 1.6rem;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 900px) {
   .hero-actions {
     justify-content: center;
   }
 
-  .hero-actions .btn-primary,
-  .hero-actions #btn-hero-whatsapp {
-    display: none;
+  .hero-actions .hero-contact-btn {
+    display: none !important;
   }
 
-  .hero-actions a[href="#productos"] {
+  .hero-actions .hero-products-btn {
     background: var(--berry);
     color: var(--foam);
     border-color: transparent;
     box-shadow: 0 10px 24px rgba(165, 40, 40, 0.28);
   }
 
-  .hero-actions a[href="#productos"]:hover {
+  .hero-actions .hero-products-btn:hover {
     background: var(--berry-deep);
   }
 }
@@ -404,6 +403,13 @@ h3,
   margin-top: 1rem;
   font-size: 0.92rem;
   color: var(--ink-soft);
+}
+
+.catalog-note {
+  margin: clamp(2rem, 5vw, 3rem) 0 0;
+  max-width: 40rem;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
 }
 
 .band {

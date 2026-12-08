@@ -24,7 +24,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560;9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=20260308" />
   </head>
   <body>
     <header class="site-header">
@@ -55,9 +55,9 @@
             <span class="hero-lead-line">Sin preparados industriales.</span>
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" id="btn-hero-email" href="#contacto">Encargar por correo</a>
-            <a class="btn btn-ghost" id="btn-hero-whatsapp" href="#contacto">WhatsApp</a>
-            <a class="btn btn-ghost" href="#productos">Ver productos</a>
+            <a class="btn btn-primary hero-contact-btn" id="btn-hero-email" href="#contacto">Encargar por correo</a>
+            <a class="btn btn-ghost hero-contact-btn" id="btn-hero-whatsapp" href="#contacto">WhatsApp</a>
+            <a class="btn btn-ghost hero-products-btn" href="#productos">Ver productos</a>
           </div>
         </div>
       </section>
@@ -101,6 +101,126 @@
           <article class="product product--flip">
             <div class="product-media">
               <img
+                src="./images/tarta-huesitos-fresas.jpg"
+                alt="Tarta de Huesitos y fresas con lazo rojo y topper de Feliz cumpleaños"
+                width="1200"
+                height="960"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-body">
+              <h3>La Clásica de Huesitos y Fresas</h3>
+              <span class="price">75&nbsp;€</span>
+              <p>
+                Bizcocho casero elaborado desde cero, relleno de nata montada
+                100&nbsp;% láctea, cobertura de chocolate fondant, fresas frescas
+                naturales y corona de barritas Huesitos.
+              </p>
+              <ul class="specs">
+                <li>14 raciones aprox.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product">
+            <div class="product-media">
+              <img
+                src="./images/tarta-ferrero.jpg"
+                alt="Tarta dorada de Ferrero Rocher con almendra crocanti y bombones"
+                width="1200"
+                height="960"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-body">
+              <h3>La Dorada de Ferrero</h3>
+              <span class="price">70&nbsp;€</span>
+              <p>
+                Bizcocho artesanal jugoso con relleno cremoso de avellana y cacao,
+                borde de almendra crocanti, acabado dorado comestible y surtido de
+                bombones Ferrero Rocher y Raffaello.
+              </p>
+              <ul class="specs">
+                <li>10 raciones aprox.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product product--flip">
+            <div class="product-media">
+              <img
+                src="./images/tarta-bosque-rojo.jpg"
+                alt="Tarta con Huesitos bicolor, fresas, frambuesas y nubes"
+                width="1200"
+                height="960"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-body">
+              <h3>Bosque Rojo y Nubes</h3>
+              <span class="price">85&nbsp;€</span>
+              <p>
+                Bizcocho casero con abundante nata fresca artesanal, cobertura de
+                chocolate, fresas y frambuesas naturales, nubes esponjosas y borde
+                bicolor de Huesitos clásicos y blancos.
+              </p>
+              <ul class="specs">
+                <li>15 raciones aprox.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product">
+            <div class="product-media">
+              <img
+                src="./images/tarta-chocolate-lima.jpg"
+                alt="Tarta de chocolate negro con almendra laminada, limón y lima"
+                width="1200"
+                height="960"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-body">
+              <h3>Chocolate Intenso y Lima</h3>
+              <span class="price">55&nbsp;€</span>
+              <p>
+                Bizcocho intenso de cacao puro con relleno casero de mermelada
+                natural de lima, cobertura de ganache de chocolate negro, almendra
+                laminada y cítricos frescos.
+              </p>
+              <ul class="specs">
+                <li>12 raciones aprox.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product product--flip">
+            <div class="product-media">
+              <img
+                src="./images/tarta-hojaldre-huerta.jpg"
+                alt="Hojaldre rectangular con crema pastelera, mango, kiwi, piña y frambuesas"
+                width="1200"
+                height="960"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-body">
+              <h3>Hojaldre de la Huerta</h3>
+              <span class="price">50&nbsp;€</span>
+              <p>
+                Plancha crujiente de hojaldre de mantequilla con crema pastelera
+                artesanal y fruta fresca de temporada cortada al momento (mango,
+                kiwi, piña natural y frambuesas — fruta a elegir bajo encargo).
+              </p>
+              <ul class="specs">
+                <li>10 raciones aprox.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product">
+            <div class="product-media">
+              <img
                 src="./images/roscon.jpg"
                 alt="Roscón de Reyes artesanal con almendra y fruta escarchada, sin nata"
                 width="1200"
@@ -125,6 +245,11 @@
             </div>
           </article>
         </div>
+
+        <p class="catalog-note">
+          Todo bajo encargo en Madrid, con ingredientes frescos. Se puede
+          personalizar fruta o dedicatoria.
+        </p>
       </section>
 
       <section class="band" id="como">
